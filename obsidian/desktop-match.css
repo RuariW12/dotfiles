@@ -1,0 +1,52 @@
+/* Matches the desktop: dark gray, soft white, pinkish red */
+
+.theme-dark {
+  --accent-h: 343;
+  --accent-s: 70%;
+  --accent-l: 60%;
+
+  /* Grays */
+  --color-base-00: #18181B;
+  --color-base-05: #1B1B1F;
+  --color-base-10: #1D1D21;
+  --color-base-20: #141416;
+  --color-base-25: #232327;
+  --color-base-30: #2B2B30;
+  --color-base-35: #3A3A40;
+  --color-base-40: #4A4A52;
+  --color-base-50: #6E6E77;
+  --color-base-60: #8A8A93;
+  --color-base-70: #A6A6AF;
+  --color-base-100: #E8E8EC;
+
+  /* Colors based on the top bar icons */
+  --color-red: #E0527A;     --color-red-rgb: 224, 82, 122;
+  --color-orange: #FFA04D;  --color-orange-rgb: 255, 160, 77;
+  --color-yellow: #F9E2AF;  --color-yellow-rgb: 249, 226, 175;
+  --color-green: #7FC98F;   --color-green-rgb: 127, 201, 143;
+  --color-cyan: #A9DDFB;    --color-cyan-rgb: 169, 221, 251;
+  --color-blue: #93A5FF;    --color-blue-rgb: 147, 165, 255;
+  --color-purple: #C9A0FF;  --color-purple-rgb: 201, 160, 255;
+  --color-pink: #FF7EB6;    --color-pink-rgb: 255, 126, 182;
+
+  --text-highlight-bg: rgba(224, 82, 122, 0.30);
+  --code-background: #222226;
+  --code-normal: #E8E8EC;
+  --bold-color: #FFFFFF;
+  --h1-color: #FFFFFF;
+  --h2-color: #FFFFFF;
+  --h3-color: #FFFFFF;
+}
+
+body {
+  --font-monospace-theme: "JetBrainsMono Nerd Font", "JetBrains Mono";
+  --line-height-normal: 1.65;
+  --h1-size: 1.8em;   --h1-weight: 700;
+  --h2-size: 1.4em;   --h2-weight: 650;
+  --h3-size: 1.15em;  --h3-weight: 650;
+
+  /* Rounded, like the bars and launcher */
+  --radius-s: 6px;
+  --radius-m: 10px;
+  --radius-l: 14px;
+}

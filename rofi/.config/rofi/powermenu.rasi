@@ -1,0 +1,72 @@
+/* Power menu: one row of icon tiles, same look as the launcher */
+configuration {
+    show-icons: true;
+    icon-theme: "Papirus-Dark";
+    hover-select: true;
+    me-select-entry: "";
+    me-accept-entry: "MousePrimary";
+}
+
+* {
+    bg:       #18181BCC;
+    selected: #FFFFFF26;
+    text:     #F5F5F7;
+
+    font: "JetBrainsMono Nerd Font Medium 10";
+    background-color: transparent;
+    text-color: @text;
+}
+
+window {
+    width: 720px;
+    transparency: "real";
+    location: center;
+    anchor: center;
+    padding: 24px;
+    border: 1px;
+    border-color: #FFFFFF1F;
+    border-radius: 22px;
+    background-color: @bg;
+}
+
+mainbox {
+    spacing: 18px;
+    children: [ message, listview ];
+}
+
+message { padding: 6px 0px 0px 0px; }
+
+textbox {
+    horizontal-align: 0.5;
+    font: "JetBrainsMono Nerd Font Bold 12";
+}
+
+listview {
+    columns: 5;
+    lines: 1;
+    fixed-columns: true;
+    flow: horizontal;
+    scrollbar: false;
+    spacing: 10px;
+}
+
+element {
+    orientation: vertical;
+    padding: 20px 10px;
+    spacing: 14px;
+    border-radius: 16px;
+    cursor: pointer;
+}
+
+element selected { background-color: @selected; }
+
+element-icon {
+    size: 44px;
+    horizontal-align: 0.5;
+    cursor: inherit;
+}
+
+element-text {
+    horizontal-align: 0.5;
+    cursor: inherit;
+}

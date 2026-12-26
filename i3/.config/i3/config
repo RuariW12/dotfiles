@@ -1,0 +1,11 @@
+set $mod Mod4
+font pango:monospace 8
+default_border pixel 1
+floating_modifier $mod
+tiling_drag modifier titlebar
+
+include ~/.config/i3/conf.d/appearance.conf
+include ~/.config/i3/conf.d/autostart.conf
+include ~/.config/i3/conf.d/keybinds.conf
+include ~/.config/i3/conf.d/workspaces.conf
+include ~/.config/i3/conf.d/resize.conf

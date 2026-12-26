@@ -1,0 +1,35 @@
+# Edit
+
+## Everyday
+u / Ctrl+r          Undo / redo
+x                   Delete a character
+dd                  Cut a line
+yy                  Copy a line
+p / P               Paste after / before
+.                   Repeat the last change
+J                   Join with the line below
+
+## Change text
+cw                  Change to the end of the word
+ciw                 Change the whole word
+ci"                 Change inside quotes
+ci(                 Change inside brackets
+C / D               Change / delete to end of line
+r then x            Replace one character with x
+
+## How it fits together
+d c y               Delete, change, copy
+w $ G               Word, end of line, end of file
+dw                  Delete a word
+d$                  Delete to end of line
+yG                  Copy to end of file
+
+## Lines and blocks
+>> / <<             Indent / unindent
+gcc                 Comment a line
+gc                  Comment the selection
+Ctrl+v              Select a column
+
+## Find and replace
+:%s/a/b/g           Replace a with b everywhere
+:%s/a/b/gc          Same, but ask each time

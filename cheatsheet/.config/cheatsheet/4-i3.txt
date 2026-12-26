@@ -1,0 +1,26 @@
+# i3
+
+## Apps
+Super+Enter         Terminal
+Super+d             App launcher
+Super+f             Firefox
+Super+Shift+q       Close window
+Super+Shift+p       Power menu
+
+## Windows
+Super+arrows        Change focus
+Super+Shift+arrows  Move window
+Super+p             Fullscreen
+Super+h / v         Next window beside / below
+Super+w / s / e     Tabs / stacked / split
+Super+r             Resize mode, Esc to finish
+Super+Shift+Space   Float or unfloat
+
+## Workspaces
+Super+1 to 5        Main monitor
+Super+6 to 8        Vertical monitor
+Super+Shift+1 to 8  Send window there
+
+## Screenshots
+Print               Full screen, saved
+Shift+Print         Select an area, copied

@@ -1,0 +1,39 @@
+# My nvim
+
+## Files
+Ctrl+p              Find a file by name
+Space f g           Search text in all files
+Ctrl+n              Open the file sidebar
+
+## In the sidebar
+Enter               Open
+s / S               Open in a side / bottom split
+a                   New file (end with / for a folder)
+r / d               Rename / delete
+q                   Close the sidebar
+
+## Code
+K                   Show docs for this
+Space g d           Go to definition
+Space g r           Find references
+Space c a           Suggested fixes
+grn                 Rename everywhere
+]d / [d             Next / previous problem
+Ctrl+w d            Show the full problem
+
+## Autocomplete
+Tab / Shift+Tab     Next / previous suggestion
+Enter               Accept
+Ctrl+Space          Open suggestions
+Ctrl+e              Dismiss
+
+## Splits
+:vs / :sp           Split side by side / stacked
+Ctrl+w w            Next split
+Ctrl+w h j k l      Move between splits
+Ctrl+w q            Close this split
+
+## Plugins
+:Lazy               Manage plugins
+:Mason              Manage language tools
+:checkhealth        Find setup problems

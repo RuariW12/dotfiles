@@ -1,0 +1,102 @@
+/* App launcher: search bar on top, icon grid below */
+configuration {
+    modi: "drun";
+    show-icons: true;
+    icon-theme: "Papirus-Dark";
+    drun-display-format: "{name}";
+    display-drun: "";
+    matching: "normal";
+    drun-match-fields: "name,generic";
+
+    /* Mouse: hover highlights, one click opens */
+    hover-select: true;
+    me-select-entry: "";
+    me-accept-entry: "MousePrimary";
+}
+
+* {
+    bg:       #18181BCC;   /* same as the taskbar */
+    field:    #FFFFFF14;
+    selected: #FFFFFF26;
+    text:     #F5F5F7;
+    dim:      #F5F5F799;
+
+    font: "JetBrainsMono Nerd Font Medium 10";
+    background-color: transparent;
+    text-color: @text;
+}
+
+window {
+    width: 920px;
+    transparency: "real";
+    location: center;
+    anchor: center;
+    padding: 28px;
+    border: 1px;
+    border-color: #FFFFFF1F;
+    border-radius: 22px;
+    background-color: @bg;
+}
+
+mainbox {
+    spacing: 24px;
+    children: [ inputbar, listview ];
+}
+
+inputbar {
+    spacing: 14px;
+    padding: 14px 20px;
+    border-radius: 24px;
+    background-color: @field;
+    children: [ textbox-icon, entry ];
+}
+
+textbox-icon {
+    expand: false;
+    str: "";
+    text-color: @dim;
+    vertical-align: 0.5;
+}
+
+prompt, mode-switcher, message { enabled: false; }
+
+entry {
+    placeholder: "Search apps";
+    placeholder-color: @dim;
+    vertical-align: 0.5;
+    cursor: text;
+}
+
+listview {
+    columns: 5;
+    lines: 3;
+    fixed-height: true;
+    fixed-columns: true;
+    flow: horizontal;
+    cycle: false;
+    scrollbar: false;
+    spacing: 10px;
+}
+
+element {
+    orientation: vertical;
+    padding: 18px 10px;
+    spacing: 12px;
+    border-radius: 16px;
+    cursor: pointer;
+}
+
+element selected { background-color: @selected; }
+
+element-icon {
+    size: 56px;
+    horizontal-align: 0.5;
+    cursor: inherit;
+}
+
+element-text {
+    horizontal-align: 0.5;
+    vertical-align: 0.5;
+    highlight: bold;
+    cursor: inherit;
+}
