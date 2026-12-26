@@ -10,7 +10,7 @@ can link the parts you want:
 
     git clone <this repo> ~/dotfiles
     cd ~/dotfiles
-    stow i3 polybar rofi picom alacritty nvim cheatsheet shell
+    stow i3 polybar rofi picom alacritty nvim cheatsheet dunst shell
 
 Move any existing configs out of the way first. The Neovim config works on its own:
 `stow nvim`.

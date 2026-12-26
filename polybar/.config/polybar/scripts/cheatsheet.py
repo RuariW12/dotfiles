@@ -134,5 +134,27 @@ win.move(min(max(x - WIDTH // 2, area.x + GAP), area.x + area.width - WIDTH - GA
 
 GLib.unix_signal_add(GLib.PRIORITY_DEFAULT, signal.SIGTERM, Gtk.main_quit)
 win.show()
+
+# Close when you click anywhere else. Only the mouse is captured, so you can
+# keep typing in another window while the panel is open.
+def clicked(_, event):
+    w, h = win.get_size()
+    wx, wy = win.get_position()
+    inside = wx <= event.x_root < wx + w and wy <= event.y_root < wy + h
+    if event.button <= 3 and not inside:
+        Gtk.main_quit()
+
+win.add_events(Gdk.EventMask.BUTTON_PRESS_MASK)
+win.connect("button-press-event", clicked)
+
+tries = 0
+def grab():
+    global tries
+    tries += 1
+    status = display.get_default_seat().grab(
+        win.get_window(), Gdk.SeatCapabilities.ALL_POINTING, True, None, None, None)
+    return status != Gdk.GrabStatus.SUCCESS and tries < 40
+
+GLib.timeout_add(25, grab)
 Gtk.main()
 PID.unlink(missing_ok=True)

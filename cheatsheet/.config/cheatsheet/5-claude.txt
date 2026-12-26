@@ -1,0 +1,45 @@
+# Claude
+
+## Start
+claude              Start in this folder
+claude -c           Continue the last session
+claude -r           Pick an old session
+
+## While it works
+Esc                 Stop Claude
+Esc Esc             Rewind to an earlier point
+Shift+Tab           Switch permission mode
+Ctrl+o              Show the details of what it did
+Ctrl+t              Show or hide its to-do list
+Ctrl+b              Move a task to the background
+
+## Typing
+@                   Mention a file
+!                   Run a shell command
+/                   Commands and skills
+Ctrl+j              New line
+Ctrl+v              Paste an image
+Ctrl+g              Write the prompt in your editor
+Ctrl+r              Search old prompts
+Alt+p               Switch model
+
+## Commands
+/clear              Start fresh
+/compact            Shorten a long session
+/resume             Open an old session
+/init               Write a CLAUDE.md for this project
+/config             Settings, including vim mode
+?                   All shortcuts
+
+## Leave
+Ctrl+d Ctrl+d       Quit
+
+## In Neovim
+Space a c           Open or close Claude
+Space a f           Jump to Claude
+Ctrl+w Ctrl+w       Back to your code
+Space a b           Share this file
+v, then Space a s   Send the selected code
+Space a a           Accept its edit
+Space a d           Reject its edit
+Space a r           Resume a session
