@@ -11,6 +11,8 @@ ICONS = {
     "firefox": "%{F#FFA04D}\uf269%{F-}",
     "alacritty": "%{F#F9E2AF}\uf120%{F-}",
     "spotify": "%{F#3DDC78}\uf1bc%{F-}",
+    "discord": "%{F#8C97FF}\uf1ff%{F-}",
+    "code": "%{F#4DA8FF}\U000f0a1e%{F-}",
     "obsidian": "%{T5}%{F#B794FF}\ue000%{F-}%{T3}",
 }
 NVIM = "%{T4}%{F#3FA9F5}\ue000%{F#7FC94B}\ue001%{F-}%{T3}"

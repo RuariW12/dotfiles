@@ -22,5 +22,6 @@ Super+6 to 8        Vertical monitor
 Super+Shift+1 to 8  Send window there
 
 ## Screenshots
+Super+Shift+s       Select an area, copied and saved
 Print               Full screen, saved
 Shift+Print         Select an area, copied

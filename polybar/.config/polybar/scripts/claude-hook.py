@@ -85,5 +85,8 @@ temp.replace(file)
 messages = {"done": "Finished", "needs": "Needs your input", "error": "Stopped by an error"}
 if state in messages and state != before and not focused():
     project = pathlib.Path(event.get("cwd", "")).name or "Claude Code"
+    pose = {"done": "done", "needs": "needs-you", "error": "error"}[state]
+    icon = pathlib.Path.home() / f".config/polybar/ghost/sudo-art/sudo-{pose}.png"
     run("notify-send", "-a", "Claude Code", "-u", "normal", "-t", "8000",
+        *(["-i", str(icon)] if icon.exists() else []),
         f"Claude: {messages[state]}", project)

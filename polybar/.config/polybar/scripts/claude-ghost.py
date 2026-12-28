@@ -9,7 +9,7 @@ FRAMES = {   # color, seconds per frame, frames (ghost + extra)
     "working": ("#D9CCFF", 0.25, ["\ue100\ue10a", "\ue101\ue10b", "\ue102\ue10c", "\ue103\ue10d"]),
     "done":    ("#7FE0A0", 0.35, ["\ue108\ue112", "\ue109\ue113"]),
     "needs":   ("#F9D66B", 0.35, ["\ue106\ue111", "\ue107\ue10d"]),
-    "error":   ("#FF6B6B", 0.35, ["\ue106\ue111", "\ue107\ue10d"]),
+    "error":   ("#FF6B6B", 0.2,  ["\ue114\ue111", "\ue115\ue111", "\ue114\ue10d", "\ue115\ue10d"]),
 }
 ORDER = ["error", "needs", "done", "working", "idle"]   # most important first
 

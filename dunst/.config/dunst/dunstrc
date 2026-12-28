@@ -22,7 +22,7 @@
     icon_theme = Papirus-Dark
     enable_recursive_icon_lookup = true
     min_icon_size = 32
-    max_icon_size = 40
+    max_icon_size = 64
     highlight = "#E0527A"
 
     mouse_left_click = do_action, close_current
